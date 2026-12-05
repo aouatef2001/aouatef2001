@@ -1,37 +1,48 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:F4C0D1,50:ED93B1,100:D4537E&height=200&section=header&text=Aouatef%20Taouali&fontSize=46&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Front%20End%20Web%20Developer&descAlignY=58&descSize=18&descColor=FBEAF0)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:F4C0D1,50:ED93B1,100:D4537E&height=200&section=header&text=Aouatef%20Taouali&fontSize=46&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering%20Student&descAlignY=58&descSize=16&descColor=FBEAF0)
+
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=26&pause=1000&color=D4537E&center=true&vCenter=true&width=700&lines=Front+End+Web+Developer;Always+learning+new+things)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=26&pause=1200&color=D4537E&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Building+ideas+into+applications;Always+learning+and+growing)](https://git.io/typing-svg)
+
 </div>
 
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Gmail-E8A0AE?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aouateftaouali@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D4537E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aouatef-taouali-a52152260)
-[![visitors](https://komarev.com/ghpvc/?username=aouatef2001&label=Visitors&color=e8a0ae&style=for-the-badge)]()
+[![Visitors](https://komarev.com/ghpvc/?username=aouatef2001&label=Visitors&color=e8a0ae&style=for-the-badge)]()
 
 </div>
 
 ---
 
-## 🌸 À propos de moi
+## 🌸 About Me
 
 ```js
 const aouatef = {
-  formation : "Bachelor's @ High School of Technology Ibn Tofail",
-  background: "Specialized Technician diploma in Digital Development",
-  stack     : ["HTML5", "CSS3", "JavaScript", "PHP", "Laravel", "MySQL", "Git"],
-  learning  : ["React", "Algorithms"],
-  projet    : "Personal Portfolio Website",
-  fun_fact  : "I love clean, minimal design",
+  education: "Master's in Advanced Software Engineering & DevOps",
+  background: "Specialized Technician in Digital Development",
+  interests: [
+    "Full Stack Development",
+    "Software Engineering",
+    "Artificial Intelligence",
+    "DevOps"
+  ],
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "PHP",
+    "Laravel",
+    "Node.js",
+    "MySQL",
+    "Git"
+  ],
+  currentlyBuilding: "❤️PDF - File Conversion Web Application",
+  learning: ["Advanced JavaScript", "Algorithms", "DevOps"],
+  funFact: "I love clean code and minimal design ♡"
 };
-```
-
-- 🌷 Actuellement : refining my personal portfolio (editorial minimal design, scroll reveal animations)
-- 📚 J'apprends : React, Node.js, Algorithms
-- 🦋 Intéressée par : clean code, modern UI/UX, full stack development
-
----
 
 ## 🛠️ Stack Technique
 
